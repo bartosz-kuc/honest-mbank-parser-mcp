@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """mbank-parser-mcp — MCP server for parsing mBank CSV exports.
 
 Parses the CSV format that mBank's web banking exports for the "Lista
