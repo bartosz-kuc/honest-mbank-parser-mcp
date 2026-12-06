@@ -1,5 +1,7 @@
 # mbank-parser-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-mbank-parser-mcp -->
+
 Local MCP server that parses **mBank CSV operation exports** — the exact file you can download from the mBank web app under "Historia" → "Eksportuj do CSV". Runs entirely offline. Nothing leaves your machine.
 
 Part of the [honest-mcp family](https://github.com/bartosz-kuc?tab=repositories) of small, auditable, local-first MCP servers.
@@ -64,6 +66,29 @@ Claude Desktop `claude_desktop_config.json`:
   }
 }
 ```
+
+### Alternative: install from PyPI (`uvx`)
+
+The server is also published on PyPI as `honest-mbank-parser-mcp`, so you can skip the clone and the venv. With [uv](https://docs.astral.sh/uv/) installed:
+
+```bash
+claude mcp add mbank -- uvx honest-mbank-parser-mcp
+```
+
+Claude Desktop `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "mbank": {
+      "command": "uvx",
+      "args": ["honest-mbank-parser-mcp"]
+    }
+  }
+}
+```
+
+`pip install honest-mbank-parser-mcp` works too; it installs the `honest-mbank-parser-mcp` command.
 
 ## Example usage
 

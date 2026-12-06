@@ -1,10 +1,23 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "mbank-parser-mcp",
-  "description": "Local MCP server that parses mBank CSV operation exports — fully offline, no bank connection.",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bartosz-kuc/honest-mbank-parser-mcp",
+  "title": "mBank CSV Parser",
+  "description": "Local MCP server that parses mBank CSV exports. Fully offline, no bank connection.",
   "repository": {
     "url": "https://github.com/bartosz-kuc/honest-mbank-parser-mcp",
     "source": "github"
   },
-  "version": "0.1.0"
+  "websiteUrl": "https://github.com/bartosz-kuc/honest-mbank-parser-mcp",
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "honest-mbank-parser-mcp",
+      "version": "0.2.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
 }
